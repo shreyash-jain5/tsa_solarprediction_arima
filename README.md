@@ -1,10 +1,10 @@
-🌞 Time Series Solar Power Prediction (ARIMA Model)
-📘 Project Overview
+# 🌞 Time Series Solar Power Prediction (ARIMA Model)
+## 📘 Project Overview
 
 This project focuses on time series analysis and forecasting of solar power generation using the ARIMA (AutoRegressive Integrated Moving Average) model.
 The dataset contains Italy’s total solar generation and energy load data for the year 2016, which is analyzed to predict future solar generation patterns.
 
-🧠 Objectives
+## 🧠 Objectives
 
 Understand solar energy generation trends over time.
 
@@ -16,7 +16,7 @@ Build and evaluate an ARIMA model for solar generation forecasting.
 
 Visualize actual vs predicted values to assess model performance.
 
-📊 Dataset
+## 📊 Dataset
 
 File: TimeSeries_TotalSolarGen_and_Load_IT_2016.csv
 Columns include:
@@ -27,7 +27,7 @@ IT_solar_generation: Solar power generated in Italy (in MW)
 
 IT_load_actual: Actual electrical load consumption (in MW)
 
-⚙️ Tech Stack
+## ⚙️ Tech Stack
 
 Language: Python 🐍
 
@@ -41,7 +41,7 @@ statsmodels — ARIMA modeling and ADF test
 
 scikit-learn — Evaluation metrics
 
-🧾 Key Steps
+## 🧾 Key Steps
 
 Data Cleaning and Preprocessing
 
@@ -67,34 +67,34 @@ Forecast on test data
 
 Compare Actual vs Predicted using visualization
 
-📈 Results
+## 📈 Results
 
 The ARIMA model effectively captured short-term fluctuations.
 
 Future scope includes using SARIMA, Prophet, or LSTM models for better seasonality and long-term forecasting.
 
-💻 How to Run
+## 💻 How to Run
 
-Clone the repository:
-
+** Clone the repository:
+``` bash
 git clone https://github.com/shreyash-jain5/tsa_solarprediction_arima.git
 
-
-Navigate to the folder:
-
+```
+** Navigate to the folder:
+``` bash
 cd tsa_solarprediction_arima
+```
 
-
-Open the notebook:
-
+** Open the notebook:
+```bash
 jupyter notebook tsa_project1.ipynb
 
-
 Run all cells sequentially.
-
-🧑‍💻 Author
+```
+## 🧑‍💻 Author
 
 Shreyash Jain
 B.Tech (AIML) | AITR Indore
-📧 [YourEmailHere@gmail.com
-]
+📧 Jainshreyash80@gmail.com
+
+
