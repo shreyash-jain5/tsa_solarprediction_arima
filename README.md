@@ -19,7 +19,7 @@ Visualize actual vs predicted values to assess model performance.
 ## 📊 Dataset
 
 File: TimeSeries_TotalSolarGen_and_Load_IT_2016.csv
-Columns include:
+Columns include: there are three colums named below
 
 utc_timestamp: Date and time of observation (UTC format)
 
@@ -96,5 +96,6 @@ Run all cells sequentially.
 Shreyash Jain
 B.Tech (AIML) | AITR Indore
 📧 Jainshreyash80@gmail.com
+
 
 
